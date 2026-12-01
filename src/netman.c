@@ -65,7 +65,7 @@ static int wifi_country_set (void)
     if (pclose (fp)) return 1;
 
     // is the country set?
-    if (system ("rcn nonint get_wifi_country > /dev/null")) return 0;
+    if (system ("rcn get_wifi_country > /dev/null")) return 0;
 
     return 1;
 }
