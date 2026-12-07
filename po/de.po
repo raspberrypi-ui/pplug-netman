@@ -25,9 +25,9 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/network-manager-"
 "applet/\n"
 "POT-Creation-Date: 2021-02-03 09:54+0100\n"
-"PO-Revision-Date: 2018-08-25 23:06+0200\n"
 "Last-Translator: Mario Blättermann <mario.blaettermann@gmail.com>\n"
 "Language-Team: Deutsch <gnome-de@gnome.org>\n"
+"PO-Revision-Date: 2018-08-25 23:06+0200\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -641,8 +641,8 @@ msgid ""
 "The NetworkManager Applet could not find some required resources (the .ui "
 "file was not found)."
 msgstr ""
-"Das Netzwerk-Manager-Applet konnte benötigte Ressourcen nicht finden (Die ."
-"ui-Datei wurde nicht gefunden)."
+"Das Netzwerk-Manager-Applet konnte benötigte Ressourcen nicht finden "
+"(Die .ui-Datei wurde nicht gefunden)."
 
 #: src/applet-dialogs.c:1152
 msgid "Missing resources"
@@ -2055,10 +2055,10 @@ msgstr "IPv6-Erweiterungen zum Schutz der _Privatsphäre"
 msgid ""
 "If enabled, it makes the kernel generate a temporary IPv6 address in "
 "addition to the public one generated from MAC address. This enhances "
-"privacy, but could cause problems in some applications. If set to \"Default"
-"\", the value from NetworkManager global configuration is used. If that is "
-"also unset, use the kernel default value read from file \"/proc/sys/net/ipv6/"
-"conf/default/use_tempaddr\""
+"privacy, but could cause problems in some applications. If set to "
+"\"Default\", the value from NetworkManager global configuration is used. If "
+"that is also unset, use the kernel default value read from file \"/proc/sys/"
+"net/ipv6/conf/default/use_tempaddr\""
 msgstr ""
 
 #: src/connection-editor/ce-page-ip6.ui:323
@@ -3779,15 +3779,15 @@ msgstr "Allgemeine Benutzerschnittstelle konnte nicht geladen werden."
 #: src/connection-editor/page-infiniband.c:43
 msgid ""
 "This option locks this connection to the network device specified either by "
-"its interface name or permanent MAC or both. Examples: “ib0”, “80:00:00:48:"
-"fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65”, “ib0 (80:00:00:48:"
-"fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)”"
+"its interface name or permanent MAC or both. Examples: “ib0”, "
+"“80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65”, “ib0 "
+"(80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)”"
 msgstr ""
 "Diese Option ordnet diese Verbindung eindeutig dem hier entweder durch den "
 "Schnittstellennamen, die permanente MAC-Adresse oder beides angegebenen "
-"Netzwerkgerät zu. Beispiele: »ib0«, »80:00:00:48:"
-"fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65«, »ib0 (80:00:00:48:"
-"fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)«"
+"Netzwerkgerät zu. Beispiele: »ib0«, "
+"»80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65«, »ib0 "
+"(80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)«"
 
 #: src/connection-editor/page-infiniband.c:134
 msgid "Could not load InfiniBand user interface."
@@ -4303,8 +4303,8 @@ msgid ""
 "This program is a component of NetworkManager (https://wiki.gnome.org/"
 "Projects/NetworkManager/)."
 msgstr ""
-"Dieses Programm ist eine Komponente von NetworkManager (https://wiki.gnome."
-"org/Projects/NetworkManager/)."
+"Dieses Programm ist eine Komponente von NetworkManager (https://"
+"wiki.gnome.org/Projects/NetworkManager/)."
 
 #: src/main.c:31
 msgid ""
@@ -4429,6 +4429,48 @@ msgstr "PEM-Zertifikate (*.pem, *.crt, *.cer)"
 #: src/utils/utils.c:546
 msgid "DER, PEM, or PKCS#12 private keys (*.der, *.pem, *.p12, *.key)"
 msgstr "DER-, PEM-, oder PKCS#12-Privatschlüssel (*.der, *.pem, *.p12, *.key)"
+
+msgid "insecure."
+msgstr "unsicher."
+
+msgid "_Turn Off Wireless LAN"
+msgstr "WLAN _ausschalten"
+
+msgid "_Turn On Wireless LAN"
+msgstr "WLAN _einschalten"
+
+msgid "IP : %s"
+msgstr "IP: %s"
+
+msgid "Do you want to disconnect from the wireless network '%s'?"
+msgstr "Verbindung mit dem WLAN „%s“ trennen?"
+
+msgid "_Advanced Options"
+msgstr "_Erweiterte Optionen"
+
+msgid "Click here to set Wi-Fi country"
+msgstr "Hier klicken, um das WLAN-Land festzulegen"
+
+msgid "Wi-Fi country must be set to connect to Wi-Fi networks"
+msgstr "Für WLAN-Verbindungen muss das WLAN-Land festgelegt sein"
+
+msgid "Create Wi-Fi _Hotspot…"
+msgstr "WLAN-_Hotspot erstellen …"
+
+msgid "_Available networks"
+msgstr "_Verfügbare Netzwerke"
+
+msgid "Wi-Fi network connection “%s” active: %s (hotspot)"
+msgstr "WLAN-Verbindung „%s“ aktiv: %s (Hotspot)"
+
+msgid "WPA/WPA2/WPA3"
+msgstr "WPA/WPA2/WPA3"
+
+msgid "Controller for Network Manager"
+msgstr "Steuerung für NetworkManager"
+
+msgid "Disconnecting..."
+msgstr "Trennen …"
 
 #~ msgid "missing EAP-FAST PAC file"
 #~ msgstr "EAP-FAST PAC-Datei fehlt"
