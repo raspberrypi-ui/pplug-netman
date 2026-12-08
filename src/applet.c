@@ -192,11 +192,8 @@ static void nma_menu_add_wifi_switch_item (GtkWidget *menu, NMApplet *applet)
 
 static void set_country (GObject *o, gpointer data)
 {
-    if (fork () == 0)
-    {
-        char *args[] = { "rpcc", "localisation", "on_set_wifi", NULL };
-        execvp ("rpcc", args);
-    }
+    char *args[] = { "rpcc", "localisation", "on_set_wifi", NULL };
+    g_spawn_async (NULL, args, NULL, G_SPAWN_SEARCH_PATH, NULL, NULL, NULL, NULL);
 }
 
 char *get_ip (NMDevice* device)
